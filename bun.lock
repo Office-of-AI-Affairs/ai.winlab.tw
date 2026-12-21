@@ -105,6 +105,9 @@
     "sharp",
     "unrs-resolver",
   ],
+  "patchedDependencies": {
+    "@better-auth/core@1.7.12": "patches/@better-auth%2Fcore@1.7.12.patch",
+  },
   "overrides": {
     "@tiptap/core": "^3.31.3",
     "@tiptap/extension-text-style": "^3.31.3",

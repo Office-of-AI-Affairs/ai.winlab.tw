@@ -22,5 +22,8 @@
     "@tiptap/extension-text-style": "^3.31.3",
     "happy-dom": "^21.0.4",
     "zod": "^4.6.7"
+  },
+  "patchedDependencies": {
+    "@better-auth/core@1.7.12": "patches/@better-auth%2Fcore@1.7.12.patch"
   }
 }

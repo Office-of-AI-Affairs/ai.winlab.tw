@@ -48,6 +48,15 @@ bun run --filter '@winlab/web' dev   # run only the web app
 
 Or `cd apps/<name>` and use the app's own scripts (`bun dev`, `bun run check`).
 
+## Patched dependencies
+
+`patches/` holds `bun patch` files, applied by `bun install`.
+
+- `@better-auth/core`: an expected refusal (4xx) no longer marks its span as
+  an error; 5xx and exceptions still do. When you upgrade better-auth, make
+  the patch again for the new version. `apps/web/lib/otel/auth-spans.test.ts`
+  fails without it.
+
 ## Schema
 
 SQL migrations in `apps/web/drizzle/` are the source of truth; see the
